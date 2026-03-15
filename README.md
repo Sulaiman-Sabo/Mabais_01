@@ -1,4 +1,4 @@
-# Greenfield Academy Frontend
+# MABAIS ACADEMY Frontend
 
 Modern, responsive, and accessible school website UI built with Next.js, Tailwind CSS, Heroicons, Framer Motion, and Headless UI.
 
