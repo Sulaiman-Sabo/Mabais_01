@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+coverage
+.DS_Store
+*.log
+.env*
+
+# Local/editor
+.vscode/
+
+# Optional local source assets (already copied to public/media)
+/Blue White Modern school Logo.png
+/S_H._2.jpg
